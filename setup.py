@@ -11,7 +11,7 @@ setup(
         'appdirs==1.4.3',
         'boto3==1.4.3',
         'botocore==1.4.92',
-        'docutils==0.13.1',
+        'docutils==0.23.1',
         'ExifRead==2.1.2',
         'futures==3.0.5',
         'hachoir==3.1.1',

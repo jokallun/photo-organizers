@@ -1,7 +1,7 @@
 ExifRead==2.1.2
 boto3==1.4.3
 botocore==1.4.92
-docutils==0.13.1
+docutils==0.23.1
 futures==3.0.5
 hachoir3==3.0a2
 invoke
